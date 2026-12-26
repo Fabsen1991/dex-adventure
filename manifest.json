@@ -1,6 +1,6 @@
 {
  "hd": {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "patches": [
    {
     "nach": "1.3.6",
@@ -13,6 +13,18 @@
      }
     ],
     "von": "1.3.5"
+   },
+   {
+    "nach": "1.3.7",
+    "sha": "974a47a0ea7faa98d59fe543a474cd3f742a8b248d5ffc7abb9321b2aac83402",
+    "bytes": 2743622,
+    "teile": [
+     {
+      "url": "https://raw.githubusercontent.com/Fabsen1991/dex-adventure/main/dateien/hd-1.3.6-1.3.7.dexpatch",
+      "bytes": 2743622
+     }
+    ],
+    "von": "1.3.6"
    }
   ],
   "voll": {
@@ -36,7 +48,7 @@
   }
  },
  "klassik": {
-  "version": "1.2.10",
+  "version": "1.2.11",
   "patches": [
    {
     "nach": "1.2.10",
@@ -49,6 +61,18 @@
      }
     ],
     "von": "1.2.9"
+   },
+   {
+    "nach": "1.2.11",
+    "sha": "72b9b859324347d6b5ba75dbe7f479a858539a73c3f2e5ed35f9a642fb3d1e6d",
+    "bytes": 2465440,
+    "teile": [
+     {
+      "url": "https://raw.githubusercontent.com/Fabsen1991/dex-adventure/main/dateien/klassik-1.2.10-1.2.11.dexpatch",
+      "bytes": 2465440
+     }
+    ],
+    "von": "1.2.10"
    }
   ],
   "voll": {
